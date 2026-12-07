@@ -109,6 +109,6 @@ Nothing needs building. Either way below works:
 
 - The quotation form stores nothing. It checks the details, then opens WhatsApp or
   the visitor's email app with the request filled in. The visitor presses send.
-- The structured data gives no opening days, because the site states only hours.
-  Once the days are confirmed, you can add `openingHours` (for example
-  `"Mo-Fr 08:00-17:00"`) to the structured data in `index.html`.
+- Opening hours (Monday to Sunday, 08:00 to 17:00) appear in two places: the footer
+  in `index.html` (hours only) and `openingHoursSpecification` in the structured
+  data in `<head>`. If the hours change, update both.
