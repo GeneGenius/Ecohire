@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eco-Hire Solutions</title>
+<meta name="claude:search" content="Business website for Eco-Hire Solutions, a portable chemical toilet hire company in Eswatini. Visitors choose how many units they need, fill in a quotation request and send it by WhatsApp or email. Bold safety-yellow and deep-green poster look with an illustrated row of portable toilets that grows with the number chosen. Landing page, small business site, rental quote form.">
+<meta name="description" content="Portable chemical toilet hire for construction sites and events across all four regions of Eswatini. Request a quotation by WhatsApp, phone or email.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
+<style>
+/* VOICE occasion: a confident trade poster that also suits a wedding organiser
+   IDEA the roadside hire board: safety yellow, deep green, sign lettering
+   PICTURE a row of units on Eswatini hills; it grows with the number you ask for
+   COLOUR yellow sky, deep green land, white units; white reading sections
+   TYPE Barlow Semi Condensed (road-sign lettering) + Barlow
+   LAYOUT headline in the sky, units along the ground, order strip beneath; phone stacks the same way */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1f19);--ink:light-dark(#0b2e24,#e9f3ee);--soft:light-dark(#45625a,#a9c2b8);--line:light-dark(#c9d8d1,#2c4a40);--panel:light-dark(#fff,#12291f);--sky:light-dark(#ffd02b,#0f3a2e);--onsky:light-dark(#0b2e24,#fff6d6);--sun:light-dark(#ffe27a,#ffd02b);--h1:light-dark(#7fae4a,#1b5745);--h2:light-dark(#3c8a56,#16493a);--h3:light-dark(#14654a,#0f3c2f);--deep:#0a3d2e;--yel:#ffd02b;--dark:#0b2e24}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}p{margin:0;max-width:64ch}a{color:inherit}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:6px;border:2px solid var(--dark);background:var(--dark);color:#fff;font:600 17px/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#14513f}.btn.alt{background:transparent;color:inherit;border-color:currentColor}.btn.alt:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.btn.yel{background:var(--yel);color:var(--dark);border-color:var(--yel)}.btn.yel:hover{background:#ffdf6b}
+:focus-visible{outline:3px solid #1d7fd6;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="unit" viewBox="0 0 100 200">
+<rect x="78" y="0" width="6" height="22" fill="#9db3aa"/><path d="M8 24Q50 4 92 24V32H8Z" fill="#f4faf7"/><path d="M60 11Q80 15 92 24V32H60Z" fill="#cfe0d8"/>
+<rect x="10" y="32" width="80" height="154" fill="#fff"/><rect x="80" y="32" width="10" height="154" fill="#c4d8cf"/>
+<rect x="19" y="42" width="56" height="140" rx="3" fill="#1c8a63"/><path d="M62 42h10a3 3 0 0 1 3 3v134a3 3 0 0 1-3 3H62Z" fill="#14704f"/>
+<g fill="#0c4c37"><rect x="27" y="51" width="36" height="3"/><rect x="27" y="58" width="36" height="3"/><rect x="27" y="65" width="36" height="3"/></g>
+<rect x="28" y="80" width="34" height="34" rx="3" fill="#fff"/><g fill="#0a3d2e"><circle cx="38" cy="87" r="3"/><path d="M34 92h8v9h-2v8h-4v-8h-2z"/><circle cx="52" cy="87" r="3"/><path d="M50 92h4l4 11h-4v6h-4v-6h-4z"/></g>
+<rect x="64" y="118" width="7" height="16" rx="2" fill="#ffd02b"/><g fill="#14704f"><rect x="27" y="146" width="34" height="4"/><rect x="27" y="156" width="34" height="4"/><rect x="27" y="166" width="34" height="4"/></g>
+<path d="M4 186h92v9H4z" fill="#24352f"/><path d="M12 195h14v5H12zM74 195h14v5H74z" fill="#15211d"/></symbol>
+<symbol id="tent" viewBox="0 0 220 120"><path d="M14 58h192v60H14z" fill="#e6efe9"/><path d="M110 4Q80 46 4 60h212Q140 46 110 4Z" fill="#fff"/><path d="M110 4Q140 46 216 60H150Q122 46 110 4Z" fill="#d3e2da"/><path d="M82 118V72q28-16 56 0v46Z" fill="#0a3d2e"/><path d="M4 60h212l-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10-9-10-9 10z" fill="#1c8a63"/><path d="M108 4V-8h4V4z" fill="#0a3d2e"/></symbol>
+<symbol id="crane" viewBox="0 0 220 300"><g fill="none" stroke="var(--cr,#0a3d2e)" stroke-width="5"><path d="M70 300V50M92 300V50M10 50H212M10 50 81 14l131 36M81 14v36"/><path stroke-width="3" d="M70 300l22-25-22-25 22-25-22-25 22-25-22-25 22-25-22-25 22-25-22-25"/><path stroke-width="3" d="M180 50v96"/></g><path d="M8 50h34v26H8z" fill="var(--cr,#0a3d2e)"/><path d="M158 146h44v16h-44z" fill="var(--cr,#0a3d2e)"/></symbol>
+<symbol id="site" viewBox="0 0 200 140"><g fill="#d3e2da"><path d="M10 40h130v100H10z"/></g><g fill="#0a3d2e"><path d="M24 54h26v28H24zM62 54h26v28H62zM100 54h26v28h-26zM24 96h26v28H24zM62 96h26v44H62zM100 96h26v28h-26z"/></g><g stroke="#ffd02b" stroke-width="4" fill="none"><path d="M150 140V20M186 140V20M140 50h56M140 90h56M150 90l36-40M150 130l36-40"/></g></symbol>
+</defs></svg>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff;padding:8px max(5vw,16px)}
+.top .in{display:flex;align-items:center;gap:22px;min-height:48px}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px/1 "Barlow Semi Condensed",sans-serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo svg{width:20px;height:40px;flex:none}.top nav{display:flex;gap:20px}.top nav a{text-decoration:none;font-weight:500;padding:10px 0;white-space:nowrap}.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top .btn{min-height:44px;padding:8px 16px;white-space:nowrap}
+.hero{background:var(--sky);color:var(--onsky);position:relative}
+.say{position:relative;z-index:1;padding:clamp(28px,4vw,56px) max(5vw,16px) 0}
+.say h1{font-size:clamp(38px,5.6vw,68px);max-width:13em}.say p{margin-top:14px;font-size:19px;max-width:34em;font-weight:500}
+#scene{--cr:light-dark(#0a3d2e,#4f8d78);display:block;width:100%;height:clamp(290px,30vw,400px);margin-top:-30px}
+.order{background:var(--deep);color:#fff;padding:20px max(5vw,16px) 24px}
+.order .in{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end}
+.order label,.order .lab{display:block;font-weight:600;margin-bottom:6px}
+.step{display:inline-flex;border-radius:6px;overflow:hidden;background:#fff;color:var(--dark)}
+.step button{width:48px;height:48px;border:0;background:var(--yel);color:var(--dark);font:700 26px/1 Barlow,sans-serif;cursor:pointer}
+.step button:hover{background:#ffdf6b}.step input{width:64px;height:48px;border:0;text-align:center;font:700 22px Barlow,sans-serif;background:#fff;color:var(--dark);appearance:textfield;-moz-appearance:textfield}
+.step input::-webkit-inner-spin-button{display:none}.order select{height:48px;min-width:170px;border:0;border-radius:6px;padding:0 12px;font:500 17px Barlow,sans-serif;background:#fff;color:var(--dark)}
+.order .btn.alt{margin-left:auto}
+@media(max-width:940px){.top nav{display:none}}
+@media(max-width:600px){#scene{margin-top:0;height:270px}.order .in>*{flex:1 1 40%}.order .btn{flex:1 1 100%;margin:0}.order .btn.alt{display:none}.logo{gap:7px}.top .in{gap:10px}.top .btn{padding:8px 12px}.order select{width:100%;min-width:0}.say p{font-size:17px}.logo{font-size:20px}}
+</style>
+<header class="top"><div class="in">
+<a class="logo" href="#home"><svg aria-hidden="true"><use href="#unit"/></svg>Eco-Hire Solutions</a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#unit-details">The unit</a><a href="#process">How it works</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+<a class="btn yel" href="#quote">Quote: <span data-units style="margin-left:.3em">3 units</span></a>
+</div></header>
+<main>
+<section class="hero" id="home">
+<div class="say"><div class="in"><h1>Portable toilet hire for sites and events across Eswatini</h1><p>Clean, private units delivered, serviced and collected. At your service with reliability.</p></div></div>
+<svg id="scene" role="img" aria-label="A row of portable toilets in front of green hills, a crane and an event tent"></svg>
+<div class="order"><div class="in">
+<div><span class="lab" id="ql">Toilets needed</span><div class="step" role="group" aria-labelledby="ql"><button type="button" data-d="-1" aria-label="One fewer">−</button><input id="heroQty" data-qty type="number" min="1" max="50" value="3" inputmode="numeric" aria-labelledby="ql"><button type="button" data-d="1" aria-label="One more">+</button></div></div>
+<div><label for="heroRegion">Region</label><select id="heroRegion" data-region><option>Manzini</option><option>Hhohho</option><option>Lubombo</option><option>Shiselweni</option></select></div>
+<a class="btn yel" href="#quote">Get a quotation</a>
+<a class="btn alt" href="https://wa.me/26879933223" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+</div></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.svc svg{display:block;width:100%;aspect-ratio:16/9;border-radius:8px;margin-bottom:18px}.svc p,.terms p{margin-top:8px;color:var(--soft)}
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:40px;padding-top:32px;border-top:2px solid var(--ink)}
+@media(max-width:700px){.two,.terms{grid-template-columns:minmax(0,1fr)}.terms{gap:24px}}
+</style>
+<section class="band" id="services"><div class="in">
+<h2>Where we can help</h2>
+<div class="two">
+<div class="svc"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#ffd02b" d="M0 0h480v270H0z"/><path fill="#7fae4a" d="M0 190Q120 130 260 180T480 150V270H0z"/><use href="#crane" x="290" y="10" width="165" height="225"/><use href="#site" x="20" y="62" width="250" height="175"/><path fill="#14654a" d="M0 232h480v38H0z"/><use href="#unit" x="262" y="112" width="68" height="136"/><use href="#unit" x="338" y="112" width="68" height="136"/></svg>
+<h3>Construction site toilet hire</h3><p>Portable chemical toilets for sites and projects without permanent facilities, so workers, contractors and project teams have what they need nearby.</p></div>
+<div class="svc"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#0f3a2e" d="M0 0h480v270H0z"/><circle cx="400" cy="62" r="30" fill="#ffd02b"/><path fill="#1b5745" d="M0 180Q140 110 280 170T480 140V270H0z"/><path d="M0 40Q120 100 240 56T480 92" fill="none" stroke="#fff6d6" stroke-width="2"/><g fill="#ffd02b"><circle cx="40" cy="58" r="6"/><circle cx="90" cy="72" r="6"/><circle cx="140" cy="76" r="6"/><circle cx="190" cy="71" r="6"/><circle cx="240" cy="57" r="6"/><circle cx="295" cy="46" r="6"/><circle cx="350" cy="50" r="6"/><circle cx="445" cy="79" r="6"/></g><use href="#tent" x="14" y="92" width="280" height="153"/><path fill="#3c8a56" d="M0 238h480v32H0z"/><use href="#unit" x="306" y="122" width="64" height="128"/><use href="#unit" x="378" y="122" width="64" height="128"/></svg>
+<h3>Event toilet hire</h3><p>Portable toilets for weddings, private functions, gatherings and outdoor events where permanent facilities are limited.</p></div>
+</div>
+<div class="terms">
+<div><h3>Short-term rental</h3><p>For events and projects that only need units for a short time, subject to availability.</p></div>
+<div><h3>Long-term rental</h3><p>For projects that run over an extended period, with servicing agreed up front and subject to availability.</p></div>
+<div><h3>Delivery, collection and maintenance</h3><p>We deliver to your site and collect at the end. Professionals keep the units clean, with visits based on how much they are used.</p></div>
+</div></div></section>
+
+<style>
+.ud{background:var(--deep);color:#fff}.ud .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}
+.ud .pic{background:var(--yel);border-radius:8px;display:grid;place-items:end center;padding:28px 20px 0}.ud .pic svg{height:clamp(300px,36vw,430px);width:100%}
+.ud ul{list-style:none;margin:24px 0 28px;padding:0}.ud li{padding:13px 0;border-top:1px solid #3a6c5c;font-size:18px}.ud li b{font-weight:600}
+@media(max-width:700px){.ud .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ud" id="unit-details"><div class="in">
+<div class="pic"><svg viewBox="0 0 100 200" role="img" aria-label="Drawing of a portable chemical toilet"><use href="#unit"/></svg></div>
+<div><h2>The portable chemical toilet</h2>
+<ul><li><b>Enclosed and private</b></li><li><b>Door with a locking mechanism</b></li><li><b>Chemical sanitation system</b></li><li><b>Ventilated</b></li><li><b>Portable design</b>, suited to temporary placement at construction sites and events</li></ul>
+<p>Our rental packages are tailored to your project, event, location and rental duration. Delivery fees depend on location and logistics.</p></div>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px}
+.steps li{display:grid;align-content:start;grid-template-rows:auto 1fr;grid-template-columns:auto minmax(0,1fr);gap:0 16px}.steps b{grid-row:span 2;width:46px;height:46px;border-radius:50%;background:var(--yel);color:var(--dark);display:grid;place-items:center;font:700 24px/1 "Barlow Semi Condensed",sans-serif}
+.steps h3{padding-top:10px}.steps p{margin-top:8px;color:var(--soft)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="band" id="process"><div class="in"><h2>How hiring works</h2>
+<ol class="steps">
+<li><b>1</b><h3>Contact us</h3><p>Reach us by WhatsApp, phone or email to ask what is available.</p></li>
+<li><b>2</b><h3>Request a quotation</h3><p>Tell us your location, rental period, number of toilets and servicing needs.</p></li>
+<li><b>3</b><h3>Confirm your booking</h3><p>Once availability, pricing and terms are agreed, your booking is confirmed.</p></li>
+<li><b>4</b><h3>Delivery and placement</h3><p>We deliver the units and place them at the agreed location.</p></li>
+<li><b>5</b><h3>Servicing</h3><p>We clean and maintain the units according to your agreed plan.</p></li>
+<li><b>6</b><h3>Collection</h3><p>We collect the units when your rental period ends.</p></li>
+</ol></div></section>
+
+<style>
+.q{background:var(--sky);color:var(--onsky)}.q .lead{margin-top:12px}
+.qg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px;margin-top:30px;align-items:start}
+form,.slip{background:var(--panel);color:var(--ink);border-radius:8px;padding:clamp(18px,3vw,32px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}.full{grid-column:1/-1}
+form label{display:block;font-weight:600;margin-bottom:6px}form label i{font-style:normal;font-weight:400;color:var(--soft)}
+.f{width:100%;min-height:48px;border:1.5px solid light-dark(#6f8c82,#5d8373);border-radius:6px;padding:10px 12px;font:17px Barlow,sans-serif;background:var(--bg);color:var(--ink)}
+.f[aria-invalid=true]{border-color:light-dark(#b3261e,#ff9d94);border-width:2px}.err{color:light-dark(#b3261e,#ff9d94);font-size:15px;font-weight:500;margin-top:4px}.err:empty{display:none}
+form .step{border:1.5px solid light-dark(#6f8c82,#5d8373)}.pair{display:grid;grid-template-columns:84px minmax(0,1fr);gap:8px}
+.slip{position:sticky;top:84px}.slip dl{margin:16px 0 20px;border-top:2px solid var(--ink)}.slip dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.slip dt{color:var(--soft)}.slip dd{margin:0;text-align:right;font-weight:600;overflow-wrap:anywhere}.slip .btn{width:100%;margin-bottom:10px}
+.slip .go{background:light-dark(#0b2e24,#ffd02b);color:light-dark(#fff,#0b2e24);border-color:transparent}
+.slip small{display:block;font-size:15px;color:var(--soft)}#done{margin:4px 0 12px;padding:12px 14px;border-radius:6px;background:light-dark(#dff1e6,#1d4a3a);font-weight:500}#done:empty{display:none}
+@media(max-width:820px){.qg{grid-template-columns:minmax(0,1fr)}.slip{position:static}}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band q" id="quote"><div class="in"><h2>Get a quotation</h2><p class="lead">Fill this in and we receive everything we need to price your hire. You send it from your own WhatsApp or email.</p>
+<div class="qg">
+<form id="form" novalidate>
+<div><label for="name">Full name</label><input class="f" id="name" autocomplete="name" required><div class="err" id="e-name"></div></div>
+<div><label for="company">Company <i>(optional)</i></label><input class="f" id="company" autocomplete="organization"></div>
+<div><label for="phone">Phone number</label><input class="f" id="phone" type="tel" autocomplete="tel" required><div class="err" id="e-phone"></div></div>
+<div><label for="email">Email <i>(optional)</i></label><input class="f" id="email" type="email" autocomplete="email"><div class="err" id="e-email"></div></div>
+<div><label for="type">Type of project</label><select class="f" id="type"><option>Construction</option><option>Event</option><option>Wedding</option><option>Private function</option><option>Other</option></select></div>
+<div><span class="lab" id="fl" style="display:block;font-weight:600;margin-bottom:6px">Toilets needed</span><div class="step" role="group" aria-labelledby="fl"><button type="button" data-d="-1" aria-label="One fewer">−</button><input id="qty" data-qty type="number" min="1" max="50" value="3" inputmode="numeric" aria-labelledby="fl"><button type="button" data-d="1" aria-label="One more">+</button></div></div>
+<div><label for="region">Region</label><select class="f" id="region" data-region><option>Manzini</option><option>Hhohho</option><option>Lubombo</option><option>Shiselweni</option></select></div>
+<div><label for="place">Site or venue location</label><input class="f" id="place" placeholder="Town, area or landmark" required><div class="err" id="e-place"></div></div>
+<div><label for="date">Delivery date</label><input class="f" id="date" type="date" required><div class="err" id="e-date"></div></div>
+<div><label for="len">Rental period</label><div class="pair"><input class="f" id="len" type="number" min="1" value="1" inputmode="numeric"><select class="f" id="per" aria-label="Days, weeks or months"><option value="day">days</option><option value="week">weeks</option><option value="month" selected>months</option></select></div><div class="err" id="e-len"></div></div>
+<div><label for="people">People using the units <i>(optional)</i></label><input class="f" id="people" type="number" min="1" inputmode="numeric"></div>
+<div><label for="serv">Servicing needs <i>(optional)</i></label><input class="f" id="serv" placeholder="For example, weekly cleaning"></div>
+</form>
+<aside class="slip" aria-label="Your request"><h3>Your request</h3><dl id="sum"></dl>
+<div id="done" role="status"></div>
+<a class="btn go" id="wa" href="#quote" target="_blank" rel="noopener">Send on WhatsApp</a>
+<a class="btn alt" id="em" href="#quote">Send by email</a>
+<button class="btn alt" id="cp" type="button">Copy request</button>
+<small>Sending a request is not a booking. We confirm availability and price with you first.</small></aside>
+</div></div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}.gal figure{margin:0}.gal svg{display:block;width:100%;aspect-ratio:4/5;border-radius:8px}.gal figcaption{margin-top:10px;font-weight:500}.note{color:var(--soft);margin-top:10px}
+@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="gallery"><div class="in"><h2>Gallery</h2><p class="note">Draft: these drawings hold the places for real photos.</p>
+<div class="gal">
+<figure><svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#ffd02b" d="M0 0h240v300H0z"/><path fill="#14654a" d="M0 248h240v52H0z"/><use href="#unit" x="60" y="34" width="120" height="240"/></svg><figcaption>Unit, outside</figcaption></figure>
+<figure><svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#dcebe3" d="M0 0h240v300H0z"/><path fill="#bcd3c8" d="M0 0h44v300H0zM196 0h44v300h-44z"/><path fill="#8fb0a2" d="M0 300l44-58h152l44 58z"/><g fill="#8fb0a2"><path d="M80 34h80v5H80zM80 46h80v5H80zM80 58h80v5H80z"/></g><path fill="#14704f" d="M44 178h152v70H44z"/><path fill="#1c8a63" d="M44 170h152v16H44z"/><ellipse cx="120" cy="176" rx="40" ry="12" fill="#fff"/><ellipse cx="120" cy="176" rx="27" ry="7" fill="#0a3d2e"/><path fill="#fff" d="M84 168q36-60 72 0-36-12-72 0z"/><rect x="170" y="112" width="22" height="26" rx="4" fill="#fff"/><circle cx="181" cy="125" r="5" fill="#8fb0a2"/></svg><figcaption>Unit, inside</figcaption></figure>
+<figure><svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#7fae4a" d="M0 0h240v300H0z"/><path fill="#3c8a56" d="M0 130Q80 70 150 120t90-20v200H0z"/><path fill="#24352f" d="M0 246h240v54H0z"/><path fill="#ffd02b" d="M10 270h40v5H10zM90 270h40v5H90zM170 270h40v5h-40z"/><use href="#unit" x="22" y="88" width="62" height="124"/><use href="#unit" x="88" y="88" width="62" height="124"/><path fill="#fff" d="M14 210h216v22H14z"/><path fill="#fff" d="M158 150h36l26 34 12 6v42h-74z"/><path fill="#0a3d2e" d="M168 160h22l17 24h-39z"/><g fill="#15211d"><circle cx="58" cy="236" r="19"/><circle cx="192" cy="236" r="19"/></g><g fill="#c4d8cf"><circle cx="58" cy="236" r="8"/><circle cx="192" cy="236" r="8"/></g></svg><figcaption>Delivery to site</figcaption></figure>
+<figure><svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0f3a2e" d="M0 0h240v300H0z"/><circle cx="186" cy="52" r="24" fill="#ffd02b"/><path fill="#1b5745" d="M0 170q90-60 240-10v140H0z"/><use href="#tent" x="20" y="70" width="200" height="110"/><path fill="#3c8a56" d="M0 176h240v124H0z"/><use href="#unit" x="22" y="138" width="62" height="124"/><use href="#unit" x="89" y="138" width="62" height="124"/><use href="#unit" x="156" y="138" width="62" height="124"/></svg><figcaption>Units at an event</figcaption></figure>
+</div></div></section>
+
+<style>
+.ab{background:light-dark(#e3f0e6,#12291f)}.ab .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}.ab p{margin-top:16px}.ab h3{margin-top:32px}
+.ab ul{margin:18px 0 0;padding:0;list-style:none}.ab li{padding:12px 0;border-top:1px solid light-dark(#a9c7b3,#2c4a40)}.ab .r h3:first-child{margin-top:8px}
+.fq .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px clamp(28px,5vw,72px)}details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:19px}details p{padding-bottom:18px;color:var(--soft)}.fq .lead{margin:14px 0 20px;color:var(--soft)}
+@media(max-width:760px){.ab .in,.fq .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ab" id="about"><div class="in">
+<div><h2>About <span style="white-space:nowrap">Eco-Hire</span> Solutions</h2><p>Mlungisi Mavuso founded Eco-Hire Solutions in 2023 to provide reliable, hygienic and affordable portable toilets. He saw a growing need for convenient sanitation at construction sites and events, and set out to make it simpler, cleaner and more accessible.</p><p>We are based in Manzini and support construction companies, event organisers and project teams in all four regions of Eswatini.</p>
+<h3>Where we are going</h3><p>We are starting with portable toilets. Our long-term vision is to grow our fleet and expand into tools and equipment rental, as a trusted rental and site-support company for Eswatini.</p></div>
+<div class="r"><h3>What you can expect from us</h3><ul><li>Professional customer service</li><li>Reliable communication</li><li>Quick handling of quotations and enquiries</li><li>Flexible rental arrangements, subject to availability</li><li>Practical solutions for construction sites and events</li><li>A commitment to growing with your needs</li></ul></div>
+</div></section>
+
+<section class="band fq" id="faq"><div class="in"><div><h2>Questions people ask</h2><p class="lead">Something else? Message us on WhatsApp.</p><a class="btn alt" href="https://wa.me/26879933223" target="_blank" rel="noopener">Chat with us</a></div><div>
+<details open><summary>How much does it cost to hire a portable toilet?</summary><p>It depends on the rental duration, location, servicing requirements and number of units. Contact us for a quotation.</p></details>
+<details><summary>Do you deliver to construction sites?</summary><p>Yes. We arrange delivery to agreed project locations, subject to availability and logistics.</p></details>
+<details><summary>Is cleaning included in the rental?</summary><p>We agree cleaning and servicing with you during the quotation and booking process.</p></details>
+<details><summary>How often are toilets serviced?</summary><p>That is set by your rental agreement and the needs of your project.</p></details>
+<details><summary>Which areas do you cover?</summary><p>All four regions of Eswatini: Hhohho, Manzini, Lubombo and Shiselweni.</p></details>
+<details><summary>How do I book?</summary><p>Contact us by WhatsApp, phone or email to request a quotation and confirm availability.</p></details>
+<details><summary>Do you hire out tools and equipment?</summary><p>Not yet. Our long-term vision is to expand into tools and equipment rental.</p></details>
+</div></div></section>
+</main>
+
+<style>
+footer{background:var(--deep);color:#fff}.con{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:30px 0 40px}.con b{display:block;font-weight:600;color:var(--yel)}.con a{display:inline-block;padding:6px 0;overflow-wrap:anywhere}
+.priv{border-top:1px solid #3a6c5c;padding-top:20px;font-size:15px;color:#cfe0d8}.priv p+p{margin-top:8px}
+.bar{display:none}
+@media(max-width:860px){.con{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.con{grid-template-columns:minmax(0,1fr);gap:18px}.bar{display:grid;grid-template-columns:1fr 1fr;gap:1px;position:sticky;bottom:0;z-index:9;background:var(--deep)}.bar a{display:grid;place-items:center;min-height:52px;font-weight:600;text-decoration:none;background:var(--yel);color:var(--dark)}}
+</style>
+<footer class="band" id="contact"><div class="in"><h2>Talk to us</h2>
+<div class="con">
+<div><b>WhatsApp and phone</b><a href="https://wa.me/26879933223" target="_blank" rel="noopener">Chat with us</a><br><a href="tel:+26879933223">Call us: +268 7993 3223</a></div>
+<div><b>Alternative number</b><a href="tel:+26876860732">+268 7686 0732</a></div>
+<div><b>Email</b><a href="mailto:kaeloinvestments@gmail.com">kaeloinvestments@gmail.com</a></div>
+<div><b>Hours and base</b>08:00 to 17:00<br>Manzini, Eswatini</div>
+</div>
+<div class="priv"><p>Privacy: this website does not store what you type in the quotation form. Your details reach us only when you send them by WhatsApp or email, and we use them to answer your enquiry.</p><p>© 2026 Eco-Hire Solutions</p></div></div></footer>
+<div class="bar"><a href="https://wa.me/26879933223" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+26879933223">Call us</a></div>
+
+<script>
+{
+const $=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)];
+// Business contact details used by the quotation form
+const WHATSAPP='26879933223',EMAIL='kaeloinvestments@gmail.com';
+let qty=3,region='Manzini';
+const s=$('scene'),plural=(n,w)=>n+' '+w+(n===1?'':'s');
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const small=W<600,g=H*.74,hill=(y,a,f,p)=>{let d=`M0 ${H}`;for(let i=0;i<=40;i++){const x=i/40;d+=`L${x*W} ${y-a*Math.sin(x*5.2+p)-a*.45*Math.sin(x*11+p*2)}`}return `<path d="${d}L${W} ${H}Z" fill="${f}"/>`};
+  let o=`<circle cx="${W*.8}" cy="${H*.34}" r="${H*.19}" fill="var(--sun)"/>`+hill(H*.56,H*.09,'var(--h1)',.6);
+  const ch=H*(small?.62:.66),th=H*.27;
+  o+=`<use href="#crane" x="${W*.97-ch*.73}" y="${H*.68-ch}" width="${ch*.73}" height="${ch}"/>`;
+  o+=hill(H*.67,H*.05,'var(--h2)',2.4);
+  o+=`<use href="#tent" x="${W*(small?.02:.06)}" y="${H*.72-th}" width="${th*1.83}" height="${th}"/>`;
+  o+=`<path d="M0 ${g-H*.02}Q${W/2} ${g-H*.07} ${W} ${g-H*.02}V${H}H0Z" fill="var(--h3)"/>`;
+  const rows=qty<=(small?5:12)?1:qty<=(small?16:30)?2:3,per=Math.ceil(qty/rows);
+  const uw=Math.min(H*.31,W*.9/(per*1.14)),uh=uw*2,base=H*.93;
+  for(let r=rows-1;r>=0;r--){
+    const n=r===rows-1?qty-per*(rows-1):per,y=base-r*Math.min(uh*.42,H*.15),k=uw*1.14,x0=(W-n*k)/2+(k-uw)/2;
+    for(let i=0;i<n;i++){const x=x0+i*k;o+=`<path d="M${x+uw*.1} ${y}h${uw*.85}l${uw*.28} ${-uw*.1}h${-uw*.8}z" fill="#06261c" opacity=".45"/><use href="#unit" x="${x}" y="${y-uh}" width="${uw}" height="${uh}"/>`}
+  }
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const now=new Date(),iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+$('date').min=iso(now);
+const v=id=>$(id).value.trim();
+const nice=d=>{if(!d)return'';const[a,b,c]=d.split('-').map(Number);return new Date(a,b-1,c).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'})};
+const rowsOf=()=>[['Toilets',plural(qty,'unit')],['Location',[v('place'),region].filter(Boolean).join(', ')],['Project',v('type')],['Delivery date',nice(v('date'))],['Rental period',+v('len')>0?plural(+v('len'),v('per')):''],['People',v('people')],['Servicing',v('serv')]];
+const message=()=>['Hello Eco-Hire Solutions, I would like a quotation.','',...[['Name',v('name')],['Company',v('company')],['Phone',v('phone')],['Email',v('email')],...rowsOf()].filter(r=>r[1]).map(r=>r[0]+': '+r[1])].join('\n');
+const update=()=>{
+  all('[data-units]').forEach(e=>e.textContent=plural(qty,'unit'));
+  $('sum').replaceChildren(...rowsOf().filter((r,i)=>r[1]||i===3).map(([a,b])=>{const d=document.createElement('div'),t=document.createElement('dt'),e=document.createElement('dd');t.textContent=a;e.textContent=b||'Not chosen yet';d.append(t,e);return d}));
+  const m=encodeURIComponent(message());
+  $('wa').href=`https://wa.me/${WHATSAPP}?text=${m}`;
+  $('em').href=`mailto:${EMAIL}?subject=${encodeURIComponent('Quotation request: '+plural(qty,'unit')+', '+region)}&body=${m.replace(/%0A/g,'%0D%0A')}`;
+};
+const setQty=(n,from)=>{qty=Math.max(1,Math.min(50,Math.round(n)||1));all('[data-qty]').forEach(i=>{if(i!==from)i.value=qty});draw();update()};
+all('.step button').forEach(b=>b.addEventListener('click',()=>setQty(qty+ +b.dataset.d)));
+all('[data-qty]').forEach(i=>{i.addEventListener('input',()=>{if(i.value)setQty(+i.value,i)});i.addEventListener('change',()=>setQty(+i.value))});
+all('[data-region]').forEach(e=>e.addEventListener('change',()=>{region=e.value;all('[data-region]').forEach(x=>x.value=region);update()}));
+const rules={name:x=>x?'':'Enter your name',phone:x=>x.replace(/\D/g,'').length>=8?'':'Enter a phone number with at least 8 digits',email:x=>!x||/^\S+@\S+\.\S+$/.test(x)?'':'Check the email address',place:x=>x?'':'Enter the town, area or venue',date:x=>!x?'Choose a delivery date':x<iso(new Date())?'Choose today or a later date':'',len:x=>+x>=1?'':'Enter 1 or more'};
+const check=id=>{const e=rules[id](v(id));$('e-'+id).textContent=e;$(id).setAttribute('aria-invalid',!!e);$(id).setAttribute('aria-describedby','e-'+id);return !e};
+const valid=()=>{const bad=Object.keys(rules).filter(id=>!check(id));if(bad.length){$('done').textContent='A few details are missing. They are marked in the form.';$(bad[0]).focus()}return !bad.length};
+$('form').addEventListener('input',e=>{if(rules[e.target.id]&&e.target.getAttribute('aria-invalid')==='true')check(e.target.id);$('done').textContent='';update()});
+$('form').addEventListener('submit',e=>{e.preventDefault();valid()});
+$('wa').addEventListener('click',e=>{if(!valid())return e.preventDefault();$('done').textContent='Your request is ready in WhatsApp. Press send there so it reaches us.'});
+$('em').addEventListener('click',e=>{if(!valid())return e.preventDefault();$('done').textContent='Your request is ready in your email app. Press send there so it reaches us. If nothing opened, copy the request and email it to '+EMAIL+'.'});
+$('cp').addEventListener('click',async()=>{if(!valid())return;try{await navigator.clipboard.writeText(message());$('done').textContent='Copied. Paste it into a message to +268 7993 3223 or '+EMAIL+'.'}catch{$('done').textContent='Copying is blocked in this browser. Use WhatsApp or email instead.'}});
+update();
+}
+</script>
+</body>
+</html>
