@@ -66,29 +66,40 @@ If Render gives the site a different address (see "Deploy to Render"), or you ad
 a custom domain later, search and replace `https://eco-hire-solutions.onrender.com`
 across `public/` and push.
 
-## Swap in photos
+## Gallery photos
 
-The gallery currently shows drawings, marked "Draft". To use real photos:
+The gallery shows four photos from `public/img/gallery/`. Each is an
+800 × 1000 WebP (the 4:5 frame), under 200 KB, with camera data removed.
+They use `loading="lazy"`, so they load only when a visitor scrolls to the gallery.
 
-1. Convert each photo to WebP, 1000 px tall, and keep each file
-   **under 200 KB**. On a Mac, install the converter once with
-   `brew install webp`, then:
+| Caption | File |
+|---|---|
+| Unit, inside | `unit-inside.webp` |
+| Unit being cleaned | `unit-being-cleaned.webp` |
+| Delivery to site | `delivery-to-site.webp` |
+| Unit at an event | `units-at-an-event.webp` |
+
+The full-size originals are kept in `photos/`. That folder sits outside `public/`,
+so it is never published, and it is listed in `.gitignore`, so it is not pushed
+to GitHub. Keep your own backup of the originals.
+
+**To replace or add a photo**
+
+1. Convert it to WebP, 800 × 1000, under 200 KB. On a Mac, install the converter
+   once with `brew install webp`, then:
    ```
-   mkdir -p public/img/gallery
-   cwebp -q 75 -resize 0 1000 unit-outside.jpg -o public/img/gallery/unit-outside.webp
+   cwebp -q 75 -resize 800 1000 photos/new-photo.jpg -o public/img/gallery/new-photo.webp
    ls -lh public/img/gallery
    ```
-   If a file is over 200 KB, run it again with a lower `-q`, such as 65.
-   Use portrait photos, since the frames are 4:5 (800 × 1000).
-2. In `public/index.html`, find the `id="gallery"` section. In each `<figure>`,
-   replace the `<svg>…</svg>` with an image, keeping the caption. Keep
-   `loading="lazy"` so photos load only as visitors scroll to the gallery:
+   Crop the photo to portrait (4:5) first, or it will be stretched. If the file
+   is over 200 KB, run it again with a lower `-q`, such as 65.
+2. In `public/index.html`, find the `id="gallery"` section and copy one `<figure>`
+   line. Change the file name, the `alt` text (describe what the photo shows,
+   for people who cannot see it) and the caption. Keep `loading="lazy"`:
    ```html
-   <img src="img/gallery/unit-outside.webp" alt="Describe what the photo shows"
-        width="800" height="1000" loading="lazy" decoding="async"
-        style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px">
+   <figure><img src="img/gallery/new-photo.webp" alt="Describe what the photo shows" width="800" height="1000" loading="lazy" decoding="async"><figcaption>Caption</figcaption></figure>
    ```
-3. Delete the line `<p class="note">Draft: these drawings hold the places for real photos.</p>`.
+   Four photos fill one row on desktop and two rows of two on phones.
 
 ## Deploy to Render
 
