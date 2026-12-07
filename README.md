@@ -44,7 +44,7 @@ Search and replace each one across all files. For example, search for
 | Alternative phone (`+268 7686 0732`) | `index.html` footer, and the structured data in `<head>` |
 | Email (`kaeloinvestments@gmail.com`) | `js/main.js`, line 4 (`EMAIL`) |
 | | `index.html` footer, and the structured data in `<head>` |
-| Hours (`08:00 to 17:00`) | `index.html` footer |
+| Hours (`Monday to Sunday, 08:00 to 17:00`) | `index.html` footer, and `openingHoursSpecification` in the structured data in `<head>` |
 
 Phone links use the international form without spaces, for example
 `tel:+26879933223` and `https://wa.me/26879933223`.
@@ -110,5 +110,5 @@ Nothing needs building. Either way below works:
 - The quotation form stores nothing. It checks the details, then opens WhatsApp or
   the visitor's email app with the request filled in. The visitor presses send.
 - Opening hours (Monday to Sunday, 08:00 to 17:00) appear in two places: the footer
-  in `index.html` (hours only) and `openingHoursSpecification` in the structured
+  in `index.html` and `openingHoursSpecification` in the structured
   data in `<head>`. If the hours change, update both.
